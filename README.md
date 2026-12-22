@@ -1,7 +1,5 @@
 # TMANTIS — Remote Terminal App for Native AI Agents
 
-![TMANTIS Remote Terminal App for Native AI Agents](https://tmantis.com/assets/og-tmantis-remote-terminal.png)
-
 **Official site & downloads:** [tmantis.com](https://tmantis.com/) · [Download & Setup](https://tmantis.com/download/) · [Agent Browser](https://tmantis.com/agent-browser/)
 
 TMANTIS is a free, zero-account **native Rust CLI workspace (`mantis-host`)** that runs inside your real terminal on Windows, Linux, WSL, and macOS—and pairs directly to your phone over encrypted peer-to-peer UDP.
