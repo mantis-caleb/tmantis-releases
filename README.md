@@ -1,23 +1,13 @@
-# TMANTIS — Remote Terminal App for Native AI Agents
+# TMANTIS (`v0.1.90`)
 
-**Official site & downloads:** [tmantis.com](https://tmantis.com/) · [Download & Setup](https://tmantis.com/download/) · [Agent Browser](https://tmantis.com/agent-browser/)
+Free native Rust CLI host (`mantis-host`) for Windows, Linux, WSL, and macOS ([tmantis.com](https://tmantis.com/)). Runs Claude Code, Codex CLI, Antigravity, local Qwen 4, and shells in a real terminal. No wrapper bloat or account.
 
-TMANTIS is a free, zero-account **native Rust CLI workspace (`mantis-host`)** that runs inside your real terminal on Windows, Linux, WSL, and macOS—and pairs directly to your phone over encrypted peer-to-peer UDP.
+- **Organized CLI:** Auto project titles, live working lines, saved Workspaces, Old Sessions, `1-9` / `Shift+J` / `Shift+K` / `/` / `Ctrl+K` hotkeys.
+- **Direct UDP (`mantis-udp-v1`):** `terminal-dict-v1` compression, 10 ms LAN RTT, automatic encrypted relay fallback.
+- **One-QR E2E security:** Pinned TLS / `ChaCha20-Poly1305`. No VPN, Tailscale, SSH, or port forwarding.
+- **Phone control:** Terminals, Remote Desktop, real Chrome Agent Browser. Android live now, iOS coming soon.
 
-Claude Code, Codex CLI, Antigravity, local Qwen, and ordinary shells run completely natively and untouched inside your real terminal. No Electron wrapper bloat, no account creation, and no Tailscale, SSH, `tmux`, or port-forwarding setup.
-
----
-
-## Why developers use TMANTIS
-
-- **Native Rust CLI workspace inside your real terminal:** Sessions auto-group by project folder, earn automatic AI titles per project, and stream a live working tail with unmistakable `working` / `!` (needs you) / `✓` (done) badges.
-- **Veteran keyboard speed & persistence:** Jump across active sessions with `1–9`, `Shift+J` / `Shift+K`, `/` search, and `Ctrl+K` Command Palette; resume past work in searchable **Old Sessions** and auto-saved **Workspaces**. The host stays alive in the background when you close the view.
-- **Lowest-latency phone control over real cellular networks:**
-  - **`mantis-udp-v1`**: Peer-to-peer UDP with NAT traversal and automatic encrypted relay fallback—no SSH hangs when switching Wi-Fi to 5G.
-  - **`terminal-dict-v1`**: Custom preset-dictionary raw DEFLATE compression tuned for ANSI escape sequences and streaming agent output.
-  - **Versioned line sync**: Mosh-style line-level state sync that keeps instant local touch scrollback on your phone and mirrors fullscreen Claude Code and Codex TUIs cleanly.
-  - **End-to-end encrypted (`X25519` + `ChaCha20-Poly1305` / pinned TLS)**: Single-use 256-bit QR pairing secret—even the fallback relay sees only ciphertext.
-- **Full computer control when you step away:** Paired sessions include Remote Terminal, Remote Desktop, and real Chrome **Agent Browser** automation without stealing focus.
+**Pages:** [AI Remote Terminal](https://tmantis.com/remote-terminal/) · [Claude Code Remote](https://tmantis.com/claude-code-remote/) · [Download & Setup](https://tmantis.com/download/) · [Agent Browser](https://tmantis.com/agent-browser/)
 
 ---
 
@@ -29,25 +19,16 @@ Claude Code, Codex CLI, Antigravity, local Qwen, and ordinary shells run complet
 - **Android companion app:** [tmantis-android.apk](https://tmantis.com/downloads/tmantis-android.apk)
 - **Full setup & iOS status:** [tmantis.com/download](https://tmantis.com/download/)
 
-### Verified CLI install (`v0.1.89`)
+### Verified CLI install (`v0.1.90`)
 
 **Linux / WSL / macOS:**
 ```sh
-curl -fsSLo tmantis.sh https://github.com/mantis-caleb/tmantis-releases/releases/download/v0.1.89/install.sh && echo '4a4e06262f3b6833ebb83e68da22600efa0bc4001e47ff8dcaf3dd7bbdbe3246  tmantis.sh' | sh -c 'command -v sha256sum >/dev/null && exec sha256sum -c || exec shasum -a 256 -c' && sh ./tmantis.sh && export PATH="$HOME/.local/bin:$PATH"
+curl -fsSLo tmantis.sh https://github.com/mantis-caleb/tmantis-releases/releases/download/v0.1.90/install.sh && echo '88397f49e56a04acfde1ec4750ccf99b1078a7e3bd3a63d593356a19156073f8  tmantis.sh' | sh -c 'command -v sha256sum >/dev/null && exec sha256sum -c || exec shasum -a 256 -c' && sh ./tmantis.sh && export PATH="$HOME/.local/bin:$PATH"
 ```
 
-**Windows (PowerShell / CMD):**
+**Windows (PowerShell):**
 ```powershell
-powershell.exe -NoProfile -Command "Set-Variable ErrorActionPreference Stop; [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocolType::Tls12; Set-Variable p (Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString() + '.ps1')); try { Invoke-WebRequest -UseBasicParsing -MaximumRedirection 2 -TimeoutSec 30 -Uri https://github.com/mantis-caleb/tmantis-releases/releases/download/v0.1.89/install.ps1 -OutFile (Get-Variable p -ValueOnly); if ((Get-FileHash -LiteralPath (Get-Variable p -ValueOnly) -Algorithm SHA256).Hash -ne 'e96a95cf43a3aff6962119b6ed9b7c9a8675aa652f865d4c97706cc302ab7615') { throw 'Installer checksum mismatch' }; & (Get-Variable p -ValueOnly) | Tee-Object -Variable installed } finally { Remove-Item -LiteralPath (Get-Variable p -ValueOnly) -Force -ErrorAction SilentlyContinue }"
+powershell.exe -NoProfile -Command "Set-Variable ErrorActionPreference Stop; [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12; Set-Variable p (Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString() + '.ps1')); try { Invoke-WebRequest -UseBasicParsing -MaximumRedirection 2 -TimeoutSec 30 -Uri https://github.com/mantis-caleb/tmantis-releases/releases/download/v0.1.90/install.ps1 -OutFile (Get-Variable p -ValueOnly); if ((Get-FileHash -LiteralPath (Get-Variable p -ValueOnly) -Algorithm SHA256).Hash -ne 'e8517a672761f670df770688d32c0e09e8632b541d34a0b3b7c567806d80e2e1') { throw 'Installer checksum mismatch' }; & (Get-Variable p -ValueOnly) } finally { Remove-Item -LiteralPath (Get-Variable p -ValueOnly) -Force -ErrorAction SilentlyContinue }"
 ```
 
-Then run `tmantis` and scan the pairing QR code with your phone.
-
----
-
-## Distribution & Transparency
-
-- **This repository hosts public signed TMANTIS release binaries, inspectable install scripts (`install.sh`, `install.ps1`), detached Ed25519/RSA signatures (`.sig`), SHA-256 manifests, and the optional sanitized [Workflow & Skills Bundle](https://github.com/mantis-caleb/tmantis-releases/releases/tag/workflow-latest).**
-- TMANTIS CLI and mobile apps are free, zero-account proprietary binary distributions (core source repository is private).
-- The companion browser automation stack is open source at [CalebDane7/agent-browser](https://github.com/CalebDane7/agent-browser).
-- Questions or bug reports: [support@fork.me](mailto:support@fork.me) · [tmantis.com/support](https://tmantis.com/support/)
+Then run `tmantis` and scan the QR code from the phone app.
