@@ -1,4 +1,4 @@
-# TMANTIS (`v0.1.105`)
+# TMANTIS (`v0.1.106`)
 
 Free native Rust CLI host (`mantis-host`) for Windows, Linux, WSL, and macOS ([tmantis.com](https://tmantis.com/)). Runs Claude Code, Codex CLI, Antigravity, local Qwen 4, and shells in a real terminal. No wrapper bloat or account.
 
@@ -19,16 +19,16 @@ Free native Rust CLI host (`mantis-host`) for Windows, Linux, WSL, and macOS ([t
 - **Android companion app:** [tmantis-android.apk](https://tmantis.com/downloads/tmantis-android.apk)
 - **Full setup & iOS status:** [tmantis.com/download](https://tmantis.com/download/)
 
-### Verified CLI install (`v0.1.105`)
+### Verified CLI install (`v0.1.106`)
 
 **Linux / WSL / macOS:**
 ```sh
-curl -fsSLo tmantis.sh https://github.com/mantis-caleb/tmantis-releases/releases/download/v0.1.105/install.sh && echo 'b55430752fbf2dcfe9952e9cee031c143c414c2fa5ca3a628e54f380f4c81cf4  tmantis.sh' | sh -c 'command -v sha256sum >/dev/null && exec sha256sum -c || exec shasum -a 256 -c' && sh ./tmantis.sh && export PATH="$HOME/.local/bin:$PATH"
+curl -fsSLo tmantis.sh https://github.com/mantis-caleb/tmantis-releases/releases/download/v0.1.106/install.sh && echo 'd85d4708014a305368bd7d6943576df32ec4bdfcf25e265d643955cb61127e19  tmantis.sh' | sh -c 'command -v sha256sum >/dev/null && exec sha256sum -c || exec shasum -a 256 -c' && sh ./tmantis.sh && export PATH="$HOME/.local/bin:$PATH"
 ```
 
 **Windows (PowerShell):**
 ```powershell
-powershell.exe -NoProfile -Command "Set-Variable ErrorActionPreference Stop; [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12; Set-Variable p (Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString() + '.ps1')); try { Invoke-WebRequest -UseBasicParsing -MaximumRedirection 2 -TimeoutSec 30 -Uri https://github.com/mantis-caleb/tmantis-releases/releases/download/v0.1.105/install.ps1 -OutFile (Get-Variable p -ValueOnly); if ((Get-FileHash -LiteralPath (Get-Variable p -ValueOnly) -Algorithm SHA256).Hash -ne '4ade59dce80aa51bfaf032bd811f40190ccfae72da2dbdbd40d6a1d0a31cd934') { throw 'Installer checksum mismatch' }; & (Get-Variable p -ValueOnly) } finally { Remove-Item -LiteralPath (Get-Variable p -ValueOnly) -Force -ErrorAction SilentlyContinue }"
+powershell.exe -NoProfile -Command "Set-Variable ErrorActionPreference Stop; [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12; Set-Variable p (Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString() + '.ps1')); try { Invoke-WebRequest -UseBasicParsing -MaximumRedirection 2 -TimeoutSec 30 -Uri https://github.com/mantis-caleb/tmantis-releases/releases/download/v0.1.106/install.ps1 -OutFile (Get-Variable p -ValueOnly); if ((Get-FileHash -LiteralPath (Get-Variable p -ValueOnly) -Algorithm SHA256).Hash -ne '3f6ac6cb163ed2475167bf5dd11422483c0a78e38919ab0282279777b04e6584') { throw 'Installer checksum mismatch' }; & (Get-Variable p -ValueOnly) } finally { Remove-Item -LiteralPath (Get-Variable p -ValueOnly) -Force -ErrorAction SilentlyContinue }"
 ```
 
 Then run `tmantis` and scan the QR code from the phone app.
