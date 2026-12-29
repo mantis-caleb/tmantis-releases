@@ -7,7 +7,7 @@ Free native Rust CLI host (`mantis-host`) for Windows, Linux, WSL, and macOS ([t
 - **One-QR E2E security:** Pinned TLS / `ChaCha20-Poly1305`. No VPN, Tailscale, SSH, or port forwarding.
 - **Phone control:** Terminals, Remote Desktop, real Chrome Agent Browser. Android live now, iOS coming soon.
 
-**Pages:** [AI Remote Terminal](https://tmantis.com/remote-terminal/) · [Claude Code Remote](https://tmantis.com/claude-code-remote/) · [Download & Setup](https://tmantis.com/download/) · [Agent Browser](https://tmantis.com/agent-browser/)
+**Pages:** [AI Remote Terminal](https://tmantis.com/) · [Claude Code Remote](https://tmantis.com/claude-code-remote/) · [Agent Browser](https://tmantis.com/agent-browser/) · [Workflow & 114 Skills](https://tmantis.com/workflow/) · [Download & Setup](https://tmantis.com/app) · [Security Proof & Reviews](https://tmantis.com/reviews/) · [Free tmux Mobile Config Tool](https://tmantis.com/tools/tmux-mobile-config/) · [About](https://tmantis.com/about/)
 
 ---
 
