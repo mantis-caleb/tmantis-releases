@@ -1,0 +1,28 @@
+name: Report a bug
+description: Share what broke and drop a screenshot so we can fix it fast.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! Paste screenshots directly into the boxes below, or email **ereboracrew@gmail.com** if you prefer.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe what went wrong and drop any screenshots or error output here.
+      placeholder: What you tried to do and what happened instead...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce (optional)
+      placeholder: 1. Run...
+2. Tap...
+  - type: input
+    id: environment
+    attributes:
+      label: Computer OS & phone (optional)
+      placeholder: e.g. Windows 11 + Android, macOS + iPhone, Linux + TMANTIS v0.1.137
