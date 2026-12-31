@@ -1,0 +1,17 @@
+name: Request a feature
+description: Suggest a new capability, integration, or improvement for TMANTIS.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for TMANTIS? Describe it below (screenshots or mockups welcome), or email **ereboracrew@gmail.com**.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like TMANTIS to do?
+      description: Explain what you are trying to accomplish and how it would help.
+      placeholder: Describe the feature or workflow...
+    validations:
+      required: true
