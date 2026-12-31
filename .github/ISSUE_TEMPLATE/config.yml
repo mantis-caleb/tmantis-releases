@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Email the developer directly
+    url: mailto:ereboracrew@gmail.com?subject=TMANTIS%20Feedback
+    about: Prefer email over GitHub? Send bug reports, screenshots, or feature ideas to ereboracrew@gmail.com.
